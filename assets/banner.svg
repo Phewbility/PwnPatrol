@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="PwnPatrol">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0F14"/><stop offset="1" stop-color="#14202E"/></linearGradient></defs>
+<rect width="1280" height="640" fill="url(#g)"/>
+<g font-family="Consolas,Menlo,monospace" font-size="20" fill="#3A86FF" opacity="0.35">
+<text x="60" y="90">0x401136  push rbp</text><text x="60" y="560">0x40115a  call puts@plt</text>
+<text x="980" y="90">NX  PIE  RELRO</text><text x="1000" y="560">canary ?</text></g>
+<g stroke="#E63946" stroke-width="4" opacity="0.5"><circle cx="1080" cy="320" r="150" fill="none"/><circle cx="1080" cy="320" r="105" fill="none"/><circle cx="1080" cy="320" r="60" fill="none"/></g>
+<path d="M1080 320 L1185 215 A150 150 0 0 1 1230 320 Z" fill="#E63946" opacity="0.22"/>
+<g transform="translate(880,190)"><path d="M100 0 L190 34 V120 C190 195 150 240 100 262 C50 240 10 195 10 120 V34 Z" fill="#101B26" stroke="#FFD166" stroke-width="7"/>
+<text x="100" y="140" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="64" font-weight="700" fill="#E63946">&gt;_</text>
+<circle cx="100" cy="185" r="10" fill="#3A86FF"/></g>
+<text x="90" y="250" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="104" font-weight="800" fill="#F4F7FA">PwnPatrol</text>
+<text x="94" y="318" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#B9C7D6">Fast Python CLI for quick pwn binary checks</text>
+<text x="94" y="372" font-family="Consolas,Menlo,monospace" font-size="24" fill="#FFD166">functions · assembly · pseudo-C · ltrace · checksec</text>
+<rect x="94" y="430" width="560" height="52" rx="26" fill="none" stroke="#E63946" stroke-width="3"/>
+<text x="374" y="464" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="600" fill="#F4F7FA">Version 1.0 — lab / CTF autorisé uniquement</text>
+</svg>

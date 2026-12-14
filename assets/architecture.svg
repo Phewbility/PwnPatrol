@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="PwnPatrol — schéma d&#x27;exécution">
+<rect width="1280" height="720" fill="#0B0F14"/>
+<text x="64" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#F4F7FA">PwnPatrol — schéma d&#x27;exécution</text>
+<rect x="48" y="180" width="230" height="190" rx="18" fill="#14202E" stroke="#E63946" stroke-width="3"/>
+<text x="163.0" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F4F7FA">Binaire cible</text>
+<text x="163.0" y="262" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">lab / CTF</text>
+<text x="163.0" y="286" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">autorisé</text>
+<path d="M284 275.0 H316" stroke="#E63946" stroke-width="5" fill="none"/><path d="M316 266.0 L328 275.0 L316 284.0 Z" fill="#E63946"/>
+<rect x="330" y="180" width="250" height="190" rx="18" fill="#14202E" stroke="#E63946" stroke-width="3"/>
+<text x="455.0" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F4F7FA">pwnpatrol.py</text>
+<text x="455.0" y="262" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">argparse</text>
+<text x="455.0" y="286" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">-f -a -c -s -l -A</text>
+<path d="M586 275.0 H618" stroke="#E63946" stroke-width="5" fill="none"/><path d="M618 266.0 L630 275.0 L618 284.0 Z" fill="#E63946"/>
+<rect x="632" y="120" width="270" height="150" rx="18" fill="#14202E" stroke="#E63946" stroke-width="3"/>
+<text x="767.0" y="164" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F4F7FA">utils/ analyse</text>
+<text x="767.0" y="202" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">find_functions</text>
+<text x="767.0" y="226" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">assembly_code</text>
+<text x="767.0" y="250" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">decompiled_code</text>
+<rect x="632" y="330" width="270" height="150" rx="18" fill="#14202E" stroke="#E63946" stroke-width="3"/>
+<text x="767.0" y="374" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F4F7FA">utils/ sécurité</text>
+<text x="767.0" y="412" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">check_security</text>
+<text x="767.0" y="436" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">find_libraries</text>
+<path d="M908 405.0 H940" stroke="#E63946" stroke-width="5" fill="none"/><path d="M940 396.0 L952 405.0 L940 414.0 Z" fill="#E63946"/>
+<rect x="954" y="180" width="278" height="190" rx="18" fill="#14202E" stroke="#E63946" stroke-width="3"/>
+<text x="1093.0" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F4F7FA">Sortie terminal</text>
+<text x="1093.0" y="262" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">couleurs colorama</text>
+<text x="1093.0" y="286" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#F4F7FA" opacity="0.78">bannière pyfiglet</text>
+<text x="64" y="676" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F4F7FA" opacity="0.75">Outils externes supposés : radare2, ltrace, checksec, hardening-check — mapping exact par module non revérifié ici.</text></svg>

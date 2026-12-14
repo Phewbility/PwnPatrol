@@ -1,5 +1,31 @@
 # PwnPatrol
 
+![PwnPatrol](assets/banner.svg)
+
+## Illustration, DA et schéma d'exécution
+
+![Schéma d'exécution PwnPatrol](assets/architecture.svg)
+
+```mermaid
+flowchart LR
+  BIN[Binaire cible<br/>lab / CTF autorisé] --> CLI[pwnpatrol.py<br/>argparse -f -a -c -s -l -A]
+  CLI --> U1[utils/ analyse<br/>fonctions · assembleur · pseudo-C]
+  CLI --> U2[utils/ sécurité<br/>check_security · trace ltrace]
+  U1 --> EXT[Outils externes supposés<br/>radare2 · checksec · hardening-check]
+  U2 --> EXT
+  CLI --> OUT[Sortie terminal colorée<br/>colorama · bannière pyfiglet]
+```
+
+### État vérifié, divergences
+
+- **Cahier Hexa : manquant.** Aucun cahier PwnPatrol dans `Dashboard-Projets`, branche `hexa/cahiers-des-charges`, dossier `cahiers/` (vérifié le 14 décembre 2026) — rien à confronter, aucune exigence inventée.
+- **Tests réellement exécutés : aucun.** Lecture statique de `pwnpatrol.py` (`master`, commit `756dd0c`) et du README ; l'outil n'a pas été lancé ici, aucun binaire de test, aucun test automatisé dans la structure connue du dépôt.
+- **Hypothèses à confirmer :** le rôle exact de `radare2` par module `utils/` (les modules n'ont pas été relus un par un), le contenu de `requirements.txt` / `requirements.sh`, et la présence réelle de `ltrace` / `checksec` / `hardening-check` sur la machine cible.
+- **Divergence README/code corrigée ci-dessous :** l'exemple `-f -s` n'est pas l'analyse complète ; c'est `-A/--analyze` (qui force assembleur et pseudo-C sur `main`).
+- Détail code : en fin d'exécution, le script supprime un éventuel fichier littéralement nommé `&1` dans le répertoire courant — comportement à connaître avant de lancer l'outil dans un dossier de travail.
+
+---
+
 Fast Python CLI for quick pwn binary checks: functions, assembly, C pseudo-code, library-call tracing, and hardening checks.
 
 > For use on binaries you own or are explicitly authorised to analyse (lab, CTF, or written permission).
@@ -44,6 +70,8 @@ python3 pwnpatrol.py -f -s binary.bin
 # Assembly for a specific function (example from the original README)
 python3 pwnpatrol.py binary.bin -a main
 ```
+
+Flag list verified against `pwnpatrol.py` on `master` (argparse): `-f/--functions`, `-a/--assembly FUNCTION`, `-c/--code FUNCTION`, `-s/--security` (runs both `check_security` and `check_hardening`), `-l/--libraries` (ltrace), `-A/--analyze` (full analysis: functions + assembly/code of `main` + security + libraries). Note the example above (`-f -s`) is *not* the full analysis — that is `-A`.
 
 Run the tool against a binary from your own lab or a CTF challenge you are authorised to work on.
 
